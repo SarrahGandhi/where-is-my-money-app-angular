@@ -1,0 +1,49 @@
+.overview {
+    font-family: "Montserrat", sans-serif;
+
+}
+
+.overview-box-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+    max-width: 100%;
+    justify-content: center;
+    align-items: left;
+
+}
+
+.overview-balance,
+.overview-income,
+.overview-expenses {
+    border-radius: 10px;
+    border: 1px solid #CBCBCB;
+    background: #FFF;
+    padding: 20px;
+    flex: 1;
+}
+
+.overview-balance h2,
+.overview-income h2,
+.overview-expenses h2 {
+    align-items: baseline;
+    padding-top: 40px;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+.overview-income h2 {
+    color: green;
+}
+
+.overview-expenses h2 {
+    color: red;
+}
+
+.overview-balance p,
+.overview-income p,
+.overview-expenses p {
+    font-size: 12px;
+    ;
+}

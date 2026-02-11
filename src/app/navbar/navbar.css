@@ -1,0 +1,33 @@
+.navbar {
+    border-radius: 50px;
+    background: #EFEFEF;
+    width: fit-content;
+    margin: 20px;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.nav-links li {
+    padding: 20px;
+}
+
+.nav-links li:hover {
+    font-weight: 500;
+}
+
+.nav-links li:active,
+.active-link {
+    border-radius: 50px;
+    border: 1px solid #CBCBCB;
+    background: #FFF;
+    box-shadow: 1px 1px 6px 0 rgba(0, 0, 0, 0.10);
+
+
+}
